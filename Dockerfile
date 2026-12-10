@@ -7,6 +7,7 @@ RUN apk add --no-cache \
     aria2 \
     wget \
     curl \
+    git \
     nano
 
 RUN apk add --repository=http://dl-cdn.alpinelinux.org/alpine/edge/testing/ \
