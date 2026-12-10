@@ -13,7 +13,7 @@ RUN apk add --repository=http://dl-cdn.alpinelinux.org/alpine/edge/testing/ \
     rmlint
 
 RUN pip3 install --break-system-packages --upgrade pip && \
-    pip3 install --break-system-packages yt-dlp
+    pip3 install --break-system-packages git+https://github.com/yt-dlp/yt-dlp.git
 
 VOLUME ["/data"]
 COPY ./fetch.sh /etc/periodic/weekly/fetch.sh
